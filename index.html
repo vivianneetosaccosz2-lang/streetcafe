@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from Tuliptabletable.site/index1.php by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 06 Mar 2026 14:52:19 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreetCafe | Vegetarian Multi-Cuisine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Forum&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gatsby-green: #004D40;
+            --hero-gradient-end: #00695C;
+            --antique-lace: #FFF8E1;
+            --champagne: #FFECB3;
+            --silk: #FFF9C4;
+            --black-Tuliptableet: #00231F;
+            --brass: #B5A642;
+            --charcoal: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Jost', sans-serif;
+            background-color: var(--antique-lace);
+            color: var(--black-Tuliptableet);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: 'Forum', serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--gatsby-green);
+            padding: 1.5rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--brass);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--brass);
+            font-size: 1.5rem;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: var(--antique-lace);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--gatsby-green), var(--hero-gradient-end));
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Art Deco Sunburst Motif */
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background-image: repeating-conic-gradient(from 0deg, transparent 0deg 10deg, rgba(181, 166, 66, 0.05) 10deg 20deg);
+            top: -50%;
+            left: -50%;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            color: var(--brass);
+            margin-bottom: 1.5rem;
+            background: linear-gradient(to bottom, #D4AF37, #B5A642);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--antique-lace);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--brass);
+            color: var(--black-Tuliptableet);
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            font-family: 'Forum', serif;
+            font-weight: bold;
+            border: 1px solid var(--brass);
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--brass);
+        }
+
+        /* Menu Highlights */
+        .section-padding {
+            padding: 5rem 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+            font-size: 2.5rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: "◆";
+            display: block;
+            font-size: 1rem;
+            color: var(--brass);
+            margin-top: 0.5rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .menu-item {
+            background-color: white;
+            border-bottom: 4px solid var(--brass);
+            transition: transform 0.3s ease;
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .menu-text {
+            padding: 2rem;
+        }
+
+        .cuisine-name {
+            font-family: 'Forum', serif;
+            color: var(--brass);
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            margin-bottom: 0.5rem;
+        }
+
+        .dish-name {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .category {
+            font-style: italic;
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .description {
+            font-size: 0.95rem;
+            color: var(--charcoal);
+        }
+
+        .menu-cta {
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        /* About Us */
+        #about {
+            background-color: var(--champagne);
+        }
+
+        .editorial-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .editorial-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* Reservations */
+        #reservations {
+            background-color: var(--silk);
+        }
+
+        .reservation-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: rgba(255,255,255,0.5);
+            font-family: 'Jost', sans-serif;
+        }
+
+        .success-msg {
+            display: none;
+            background-color: var(--gatsby-green);
+            color: white;
+            padding: 1rem;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        .email-link {
+            display: block;
+            text-align: center;
+            margin-top: 2rem;
+            color: var(--black-Tuliptableet);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Privacy Policy */
+        #privacy {
+            font-size: 0.9rem;
+            background-color: var(--antique-lace);
+        }
+
+        .privacy-content h3 {
+            margin: 1.5rem 0 0.5rem 0;
+            font-size: 1.1rem;
+        }
+
+        /* Editorial Note */
+        .editorial-note {
+            padding: 2rem 10%;
+            text-align: center;
+            font-style: italic;
+            border-top: 1px solid rgba(0,0,0,0.05);
+            background-color: var(--antique-lace);
+            color: #777;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--black-Tuliptableet);
+            color: var(--antique-lace);
+            padding: 4rem 10%;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--brass);
+        }
+
+        .footer-links {
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--antique-lace);
+            margin: 0 1rem;
+            text-decoration: none;
+            font-size: 0.8rem;
+        }
+
+        .footer-disclaimer {
+            font-size: 0.75rem;
+            opacity: 0.7;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav ul { display: none; }
+            .section-padding { padding: 3rem 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">StreetCafe</a>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>StreetCafe</h1>
+            <p>StreetCafe offers an informational look into a multi-cuisine vegetarian dining concept where diverse plant-based traditions are celebrated through ingredient-focused global dishes.</p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <section class="section-padding" id="menu">
+        <h2 class="section-title">Menu Highlights</h2>
+        <div class="menu-grid">
+            <!-- Entry 1 -->
+            <div class="menu-item">
+                <img src="media/1.jpg" alt="Pesto Trofie Italy">
+                <div class="menu-text">
+                    <span class="cuisine-name">Italy</span>
+                    <h3 class="dish-name">Pesto Trofie</h3>
+                    <span class="category">Main</span>
+                    <p class="description">Hand-rolled pasta twists coated in a vibrant emulsion of fresh basil leaves, pine nuts, extra virgin olive oil, and aged hard vegetarian cheese.</p>
+                </div>
+            </div>
+            <!-- Entry 2 -->
+            <div class="menu-item">
+                <img src="media/2.jpg" alt="Muhammara Walnut Dip Syria">
+                <div class="menu-text">
+                    <span class="cuisine-name">Syria</span>
+                    <h3 class="dish-name">Muhammara Walnut Dip</h3>
+                    <span class="category">Platter</span>
+                    <p class="description">A savory blend of roasted red peppers and toasted walnuts, seasoned with pomegranate molasses and cumin, served with warm house-made flatbread.</p>
+                </div>
+            </div>
+            <!-- Entry 3 -->
+            <div class="menu-item">
+                <img src="media/3.jpg" alt="Vegetable Lo Mein China">
+                <div class="menu-text">
+                    <span class="cuisine-name">China</span>
+                    <h3 class="dish-name">Vegetable Lo Mein</h3>
+                    <span class="category">Bowl</span>
+                    <p class="description">Traditional wheat noodles tossed in a light soy-based sauce with crisp bok choy, shredded carrots, snow peas, and aromatic ginger root highlights.</p>
+                </div>
+            </div>
+            <!-- Entry 4 -->
+            <div class="menu-item">
+                <img src="media/4.jpg" alt="Cheese & Bean Enchiladas Mexico">
+                <div class="menu-text">
+                    <span class="cuisine-name">Mexico</span>
+                    <h3 class="dish-name">Cheese & Bean Enchiladas</h3>
+                    <span class="category">Main</span>
+                    <p class="description">Corn tortillas filled with slow-simmered black beans and melted cheese, finished with a mild tomato-chili sauce and fresh cilantro garnish.</p>
+                </div>
+            </div>
+            <!-- Entry 5 -->
+            <div class="menu-item">
+                <img src="media/5.jpg" alt="BBQ Jackfruit Sliders USA">
+                <div class="menu-text">
+                    <span class="cuisine-name">USA</span>
+                    <h3 class="dish-name">BBQ Jackfruit Sliders</h3>
+                    <span class="category">Platter</span>
+                    <p class="description">Young jackfruit slow-cooked in a tangy tomato-based barbecue sauce, served on soft buns with a side of crunchy cabbage and vinegar slaw.</p>
+                </div>
+            </div>
+            <!-- Entry 6 -->
+            <div class="menu-item">
+                <img src="media/6.jpg" alt="Natto over Rice Japan">
+                <div class="menu-text">
+                    <span class="cuisine-name">Japan</span>
+                    <h3 class="dish-name">Natto over Rice</h3>
+                    <span class="category">Bowl</span>
+                    <p class="description">Fermented soybeans served atop steamed white rice, accompanied by sliced scallions, toasted nori strips, and a dash of mild mustard for depth.</p>
+                </div>
+            </div>
+        </div>
+        <div class="menu-cta">
+            <a href="#reservations" class="btn">Book a Table</a>
+        </div>
+    </section>
+
+    <section class="section-padding" id="about">
+        <h2 class="section-title">About Us</h2>
+        <div class="editorial-content">
+            <p>StreetCafe is founded on a dedicated vegetarian philosophy that centers the natural complexity of plant-based ingredients. We believe that a meal is most fulfilling when it honors the heritage of the Earth, utilizing traditional techniques to highlight the textures and flavors inherent in vegetables, grains, and legumes.</p>
+            <p>Our multi-cuisine inspiration draws from a global map of culinary history. By selecting iconic dishes from diverse cultures, we create an informational dining experience that showcases how different regions have mastered the art of vegetarian cooking throughout the centuries.</p>
+            <p>Our ingredient sourcing mindset is focused on quality and transparency. We prioritize seasonal produce and authentic spices to ensure that every dish remains a faithful representation of its origin while adhering to our strict standards for a meat-free, alcohol-free kitchen environment.</p>
+        </div>
+    </section>
+
+    <section class="section-padding" id="reservations">
+        <h2 class="section-title">Reservations</h2>
+        <div class="reservation-container">
+            <form id="resForm" onsubmit="event.preventDefault(); document.getElementById('success').style.display = 'block';">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Preferred Date/Time</label>
+                    <input type="text" placeholder="e.g. October 12, 7:00 PM" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Submit Request</button>
+            </form>
+            <div id="success" class="success-msg">
+                Thank you. We will respond by email regarding availability.
+            </div>
+            <a href="mailto:info@Tuliptabletable.site" class="email-link">info@Tuliptabletable.site</a>
+        </div>
+    </section>
+
+    <section class="section-padding" id="privacy">
+        <h2 class="section-title">Privacy Policy</h2>
+        <div class="editorial-content privacy-content">
+            <p>This Privacy Policy describes how StreetCafe handles informational data. We are committed to maintaining the privacy and transparency of our visitors' information.</p>
+            
+            <h3>Data Collected</h3>
+            <p>We only collect information that you voluntarily provide through our reservation form, such as your name, email address, and dining preferences.</p>
+            
+            <h3>Use of Information</h3>
+            <p>Information collected is used solely to respond to reservation inquiries and coordinate availability. We do not use your data for marketing purposes.</p>
+            
+            <h3>Cookies</h3>
+            <p>This website does not utilize tracking cookies, analytics, or third-party advertising scripts.</p>
+            
+            <h3>Data Protection</h3>
+            <p>We implement standard security measures to protect the integrity of the information submitted through our website.</p>
+            
+            <h3>Third-Party Services</h3>
+            <p>We do not share, sell, or trade your personal information with third parties.</p>
+            
+            <h3>User Rights</h3>
+            <p>You may contact us at any time to request the removal of any data you have submitted via our email address.</p>
+            
+            <h3>Updates</h3>
+            <p>Any changes to this policy will be reflected on this page with an updated revision date.</p>
+        </div>
+    </section>
+
+    <div class="editorial-note">
+        <p>This website is for informational purposes regarding the StreetCafe restaurant concept. All reservations are subject to availability and confirmation by our team. Menu items and ingredients are subject to change based on seasonal availability.</p>
+    </div>
+
+    <footer>
+        <div class="footer-logo">StreetCafe</div>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#menu">Menu</a>
+            <a href="#privacy">Privacy Policy</a>
+            <a href="mailto:info@Tuliptabletable.site">Contact</a>
+        </div>
+        <p class="footer-disclaimer">StreetCafe operates as a strictly vegetarian establishment. We do not serve meat, fish, or alcohol in any capacity. This site provides factual information for prospective guests.</p>
+        <p style="margin-top: 1.5rem; font-size: 0.8rem;">© 2026 StreetCafe</p>
+    </footer>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/69a98b98a7e83f1c33b06b9a/1jiv4ijri';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
+</body>
+
+<!-- Mirrored from Tuliptabletable.site/index1.php by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 06 Mar 2026 14:52:24 GMT -->
+</html>
